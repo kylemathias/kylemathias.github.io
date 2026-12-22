@@ -37,9 +37,10 @@ const siteConfig = {
         metaDescription: "Kyle Mathias is a Marketing Technology Solutions Architect connecting marketing platforms, automating workflows, and onboarding enterprise MarTech stacks. Core focus: Integrations · iPaaS · MarTech.",
         metaKeywords: "Kyle Mathias, Marketing Technology Solutions Architect, MarTech, Integrations, iPaaS, Tray.io, Marketo, SFDC, portfolio, resume, contact",
         shareImageAlt: "Kyle Mathias - Marketing Technology Solutions Architect | Integrations · iPaaS · MarTech",
-        siteUrl: "https://kylemathias.com",
-        shareImage: "https://kylemathias.com/assets/shareimage.jpg"
-    }
+        siteUrl: "https://www.kylemathias.com",
+        shareImage: "https://www.kylemathias.com/assets/share-2026.jpg"
+    },
+
     // site-brand:generated-end
 
     // Get all pages that should appear in navigation

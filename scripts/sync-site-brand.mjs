@@ -47,6 +47,7 @@ function buildStandardMeta(page) {
     `    <meta name="description" content="${description}">`,
     `    <meta name="keywords" content="${keywords}">`,
     `    <title>${title}</title>`,
+    `    <link rel="canonical" href="${ogUrl}">`,
     '    <!-- Standard Image Meta Tag -->',
     `    <meta name="image" content="${shareImage}">`,
     '',
@@ -77,6 +78,7 @@ function buildProjectsMeta(page) {
     `    <meta name="description" content="${page.description}">`,
     `    <meta name="keywords" content="${page.keywords}">`,
     `    <title>${page.title}</title>`,
+    `    <link rel="canonical" href="${page.ogUrl}">`,
     '',
     `    <meta name="image" content="${shareImage}">`,
     `    <meta property="og:url" content="${page.ogUrl}">`,
@@ -145,7 +147,7 @@ function syncSiteConfig() {
   const brandBlock = buildSiteConfigBrand();
 
   if (content.includes(BRAND_START) && content.includes(BRAND_END)) {
-    content = replaceRegion(content, BRAND_START, BRAND_END, brandBlock);
+    content = replaceRegion(content, BRAND_START, BRAND_END, `${brandBlock},`);
   } else {
     const insertAt = content.indexOf('    // Get all pages that should appear in navigation');
     if (insertAt === -1) throw new Error('Could not find insertion point in site-config.js');

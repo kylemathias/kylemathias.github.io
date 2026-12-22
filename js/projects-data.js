@@ -521,5 +521,124 @@ window.PROJECTS_DATA = [
       "10 reports consolidated into one centralized dashboard",
       "More consistent KPI reporting across NetApp.com properties"
     ]
+  },
+  {
+    "id": "ai-work-assistant",
+    "title": "AI Work Assistant",
+    "tagline": "Chrome extension that answers questions from the tools a marketing team already uses",
+    "category": "\ud83e\udde9 Chrome Extensions",
+    "started": "2026",
+    "lastUpdated": "2026",
+    "startedYear": 2026,
+    "updatedYear": 2026,
+    "stack": [
+      "React",
+      "TypeScript",
+      "Vite",
+      "DuckDB-WASM",
+      "Power Automate",
+      "Azure Application Insights",
+      "Playwright"
+    ],
+    "highlights": [
+      "Searches Outlook, Teams, SharePoint, Slack, Asana, Zoom, and Bynder from one chat",
+      "Reads Word, PowerPoint, Excel, CSV, and PDF files on the device",
+      "Runs exact calculations on spreadsheets with a local database",
+      "Azure dashboard for usage and cost",
+      "Tagged releases through GitHub Actions to the Chrome Web Store"
+    ],
+    "metrics": [
+      "7 work tools in one chat",
+      "1,800+ automated tests"
+    ]
+  },
+  {
+    "id": "model-rankings",
+    "title": "Model Rankings",
+    "tagline": "Public data feed that scores AI models and refreshes itself every day",
+    "category": "\u2699\ufe0f Automation & Data Pipelines",
+    "started": "2025",
+    "lastUpdated": "2026",
+    "startedYear": 2025,
+    "updatedYear": 2026,
+    "stack": [
+      "Node.js",
+      "GitHub Actions",
+      "JSON"
+    ],
+    "highlights": [
+      "Intelligence, coding, and agent scores with pricing and speed",
+      "Estimates missing coding scores from calibrated benchmarks",
+      "Matches models by several naming formats"
+    ],
+    "metrics": [
+      "About 700 models scored",
+      "300+ automatic updates"
+    ]
+  },
+  {
+    "id": "restaurant-website",
+    "title": "Restaurant Website",
+    "tagline": "Redesign for a local restaurant that the owners can run themselves (in preview)",
+    "category": "\ud83c\udfe2 Full-Stack Web Applications",
+    "started": "2026",
+    "lastUpdated": "2026",
+    "startedYear": 2026,
+    "updatedYear": 2026,
+    "stack": [
+      "Astro",
+      "Cloudflare Pages",
+      "Pages CMS",
+      "GitHub Actions"
+    ],
+    "highlights": [
+      "Owners update menus, hours, and events in a simple editor",
+      "Live open or closed status and notices that expire on their own",
+      "Text versions of every menu",
+      "Automated accessibility scan found no issues"
+    ],
+    "metrics": []
+  },
+  {
+    "id": "group-chat-playlist",
+    "title": "Group Chat Playlist",
+    "tagline": "Prototype that turns songs shared in a group chat into a playlist",
+    "category": "\u2699\ufe0f Automation & Data Pipelines",
+    "started": "2026",
+    "lastUpdated": "2026",
+    "startedYear": 2026,
+    "updatedYear": 2026,
+    "stack": [
+      "Node.js",
+      "Spotify API",
+      "Apple Music API"
+    ],
+    "highlights": [
+      "Finds music links in a chat within seconds",
+      "Matches links from eight music services",
+      "Skips duplicates and flags uncertain matches"
+    ],
+    "metrics": []
+  },
+  {
+    "id": "resume-builder",
+    "title": "Resume Builder",
+    "tagline": "Local resume editor with version history and PDF export",
+    "category": "\ud83d\udee0\ufe0f Utilities & Templates",
+    "started": "2026",
+    "lastUpdated": "2026",
+    "startedYear": 2026,
+    "updatedYear": 2026,
+    "stack": [
+      "JavaScript",
+      "Node.js",
+      "Puppeteer"
+    ],
+    "highlights": [
+      "Edit inline and reorder by dragging",
+      "Named save points that can be restored",
+      "Two templates with repeatable PDF output"
+    ],
+    "metrics": []
   }
 ];

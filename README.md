@@ -34,7 +34,17 @@ PROJECT_SUMMARY_DIR=../project-portfolio-summaries npm run generate:projects
 
 Edit `data/site-brand.json`, then run `npm run sync:brand` to update meta tags and nav subtitles across all pages. On Windows without Python, the Node script runs automatically; you can also use `python3 scripts/sync-site-brand.py` if Python is installed.
 
+## Resume
+
+Edit the resume in the separate `resume-builder` project and run `npm run export` there. Then run `npm run sync:resume` here to update `resume.html` and the PDF. If the builder is not in a sibling folder, set `RESUME_BUILDER_DIR`.
+
 ## Notes
 
-- `styles/main.css` is a committed stylesheet. There is no Tailwind build step in the current site.
+- The site is plain HTML, CSS, and JavaScript with no build step and no runtime libraries.
+- `styles/site.css` styles every page. The typeface is Archivo, served from `assets/fonts/`.
+- `js/terrain.js` draws the wireframe landscape on any `<canvas data-terrain>`.
+- `js/projects.js` renders `projects.html` and holds the list of highlighted projects.
+- `js/systems.js` draws the systems map on the home page. Logos are in `assets/icons/`.
+- The colours are at the top of `styles/site.css`.
+- The results on the home page are written by hand. Update them when the project data changes.
 - The `dist/` directory contains static output snapshots and is not required for local development.

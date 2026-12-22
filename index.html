@@ -1,22 +1,22 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <!-- site-brand:meta-start -->
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- site-brand:meta-start -->
     <meta name="description" content="Kyle Mathias is a Marketing Technology Solutions Architect connecting marketing platforms, automating workflows, and onboarding enterprise MarTech stacks. Core focus: Integrations · iPaaS · MarTech.">
     <meta name="keywords" content="Kyle Mathias, Marketing Technology Solutions Architect, MarTech, Integrations, iPaaS, Tray.io, Marketo, SFDC, portfolio, resume, contact">
     <title>Kyle Mathias</title>
+    <link rel="canonical" href="https://www.kylemathias.com/">
     <!-- Standard Image Meta Tag -->
-    <meta name="image" content="https://kylemathias.com/assets/shareimage.jpg">
+    <meta name="image" content="https://www.kylemathias.com/assets/share-2026.jpg">
 
     <!-- Facebook Meta Tags -->
-    <meta property="og:url" content="https://kylemathias.com">
+    <meta property="og:url" content="https://www.kylemathias.com/">
     <meta property="og:type" content="website">
     <meta property="og:title" content="Kyle Mathias">
     <meta property="og:description" content="Kyle Mathias is a Marketing Technology Solutions Architect connecting marketing platforms, automating workflows, and onboarding enterprise MarTech stacks. Core focus: Integrations · iPaaS · MarTech.">
-    <meta property="og:image" content="https://kylemathias.com/assets/shareimage.jpg">
+    <meta property="og:image" content="https://www.kylemathias.com/assets/share-2026.jpg">
     <meta property="og:image:width" content="1200">
     <meta property="og:image:height" content="630">
     <meta property="og:image:alt" content="Kyle Mathias - Marketing Technology Solutions Architect | Integrations · iPaaS · MarTech">
@@ -24,192 +24,126 @@
     <!-- Twitter Meta Tags -->
     <meta name="twitter:card" content="summary_large_image">
     <meta property="twitter:domain" content="kylemathias.com">
-    <meta property="twitter:url" content="https://kylemathias.com">
+    <meta property="twitter:url" content="https://www.kylemathias.com/">
     <meta name="twitter:title" content="Kyle Mathias">
     <meta name="twitter:description" content="Kyle Mathias is a Marketing Technology Solutions Architect connecting marketing platforms, automating workflows, and onboarding enterprise MarTech stacks. Core focus: Integrations · iPaaS · MarTech.">
-    <meta name="twitter:image" content="https://kylemathias.com/assets/shareimage.jpg">
+    <meta name="twitter:image" content="https://www.kylemathias.com/assets/share-2026.jpg">
     <meta name="twitter:image:alt" content="Kyle Mathias - Marketing Technology Solutions Architect | Integrations · iPaaS · MarTech">
-    <!-- site-brand:meta-end -->
-    
-    <!-- Preconnect to critical origins -->
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    
-    <!-- Preload critical CSS and JS -->
-    <link rel="preload" href="./styles/main.css" as="style">
-    <link rel="stylesheet" href="./styles/main.css">
-    <link rel="preload" href="./js/site-config.js" as="script">
-    
-    <!-- Inline critical navigation styles for immediate rendering -->
-    <style>
-        /* Critical navigation styles */
-        body, html {
-          margin: 0;
-          padding: 0;
-          background-color: #000;
-          color: #fff;
-          font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
-          overscroll-behavior: none;
-        }
-        
-        #animated-nav {
-          position: fixed;
-          z-index: 100;
-          transition: all 0.5s cubic-bezier(0.25, 0.1, 0.25, 1);
-          padding: 15px 20px;
-          pointer-events: auto;
-        }
-        
-        #animated-nav.nav-center {
-          top: 50%;
-          left: 50%;
-          transform: translate(-50%, -50%);
-          display: flex;
-          flex-direction: column;
-          align-items: center;
-          text-align: center;
-          background-color: transparent;
-        }
-        
-        #animated-nav .nav-header {
-          margin-bottom: 34px;
-          text-align: center;
-        }
-        
-        #animated-nav .nav-header .subtitle {
-          font-size: 1.2em;
-          font-weight: 300;
-          color: white;
-          margin-top: 12px;
-          margin-bottom: 0;
-          letter-spacing: 0.8px;
-        }
-        
-        #animated-nav .nav-header .subtitle-skills {
-          font-size: 0.82em;
-          font-weight: 300;
-          color: white;
-          margin-top: 10px;
-          letter-spacing: 0.6px;
-        }
-        
-        #animated-nav .nav-header-link {
-          font-size: 3em;
-          color: white;
-          text-decoration: none;
-          position: relative;
-          transition: all 0.5s ease;
-        }
-        
-        #animated-nav .nav-header-link:after {
-          content: '';
-          position: absolute;
-          width: 0;
-          height: 2px;
-          bottom: 0;
-          left: 0;
-          background: linear-gradient(135deg, #1e3a8a, #0ea5e9);
-          transition: width 0.3s ease;
-        }
-        
-        #animated-nav .nav-header-link:hover:after {
-          width: 100%;
-        }
-        
-        #animated-nav .nav-links {
-          gap: 20px;
-          display: flex;
-          margin-top: 10px;
-        }
-        
-        #animated-nav .nav-link {
-          position: relative;
-          text-decoration: none;
-          color: #fff;
-          padding: 5px 10px;
-        }
-        
-        #animated-nav .nav-link:after {
-          content: '';
-          position: absolute;
-          width: 0;
-          height: 2px;
-          bottom: 0;
-          left: 0;
-          background: linear-gradient(135deg, #1e3a8a, #0ea5e9);
-          transition: width 0.3s ease;
-        }
-        
-        #animated-nav .nav-link:hover:after,
-        #animated-nav .nav-link.active-link:after {
-          width: 100%;
-        }
-        
-        .canvas-overlay {
-          position: absolute;
-          top: 0;
-          left: 0;
-          width: 100%;
-          height: 100vh;
-          z-index: 1;
-          color: white;
-          display: flex;
-          flex-direction: column;
-          justify-content: center;
-          align-items: center;
-          text-align: center;
-        }    </style>
-    
-    <!-- Google tag (gtag.js) -->
-    <script async src="https://www.googletagmanager.com/gtag/js?id=G-LE73LE639D"></script>
-    <script>
-      window.dataLayer = window.dataLayer || [];
-      function gtag(){dataLayer.push(arguments);}
-      gtag('js', new Date());
+  <!-- site-brand:meta-end -->
+  <meta name="theme-color" content="#e8f1fa">
+  <link rel="icon" href="./assets/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="./assets/fonts/archivo-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="./styles/site.css">
+  <script src="./js/terrain.js" defer></script>
+  <script src="./js/systems.js" defer></script>
 
-      gtag('config', 'G-LE73LE639D');
-    </script>
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-LE73LE639D"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-LE73LE639D');
+  </script>
 </head>
-<!-- Removed duplicate Google tag -->
+<body class="home">
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-head">
+    <div class="wrap">
+      <nav class="site-nav" aria-label="Main">
+        <a href="./about.html">About</a>
+        <a href="./projects.html">Projects</a>
+        <a href="./resume.html">Resume</a>
+        <a href="./contact.html">Contact</a>
+      </nav>
+    </div>
+  </header>
 
-<body>
-    <!-- Animated Navigation Component with center positioning -->
-    <div id="animated-nav" class="nav-center">
-        <div class="nav-header">
-            <a href="./" class="nav-header-link active-link">Kyle Mathias</a>
-            <!-- site-brand:nav-subtitles-start -->
+  <main id="main">
+    <section class="hero">
+      <canvas data-terrain data-horizon="0.33" aria-hidden="true"></canvas>
+      <div class="wrap">
+        <h1>Kyle Mathias</h1>
+        <!-- site-brand:nav-subtitles-start -->
             <p class="subtitle">Marketing Technology Solutions Architect</p>
             <p class="subtitle-skills">Integrations · iPaaS · MarTech</p>
-            <!-- site-brand:nav-subtitles-end -->
+        <!-- site-brand:nav-subtitles-end -->
+        <p class="hero-line">I connect marketing platforms, automate the work between them, and build the tool when nothing off the shelf fits.</p>
+        <div class="actions">
+          <a class="btn btn-main" href="./assets/KyleMathiasResume.pdf" download>Download resume</a>
+          <a class="btn" href="mailto:kylemathias@gmail.com">Email me</a>
         </div>
-        <div class="nav-links">
-            <a href="about.html" class="nav-link" id="about-link">About</a>
-            <a href="resume.html" class="nav-link" id="resume-link">Resume</a>
-          <a href="projects.html" class="nav-link" id="projects-link">Projects</a>
-            <a href="contact.html" class="nav-link" id="contact-link">Contact</a>
-        </div>
-    </div>
+        <p class="avail">Available for Marketing Technology Solutions Architect roles, remote or in the Bay Area.</p>
+      </div>
+      <a class="onward" href="#systems">See what I connect ↓</a>
+    </section>
 
-    <!-- index.html content overlay -->
-    <div class="canvas-overlay">
-        <div id="image-slider"></div>
-    </div>
+    <section class="band" id="systems"><div class="wrap section">
+      <h2>Systems I’ve connected at NetApp</h2>
+      <p class="hint">Choose a project to follow its data from one end to the other.</p>
+      <div class="pick" id="pick" role="group" aria-label="Projects"></div>
+      <svg class="diagram" id="diagram" viewBox="0 0 1200 556" aria-hidden="true"></svg>
+      <ol class="steps" id="steps" aria-hidden="true"></ol>
+      <div class="flow" aria-live="polite">
+        <div><h3 id="flow-name"></h3><p class="flow-result" id="flow-result"></p></div>
+        <div><p id="flow-text"></p><p class="flow-route" id="flow-route"></p></div>
+      </div>
+    </div></section>
 
-    <!-- Canvas for 3D background - loaded after critical content -->
-    <canvas id="3D-background-three-canvas5"></canvas>
+    <section class="wrap section" id="work">
+      <h2>Selected work at NetApp</h2>
+      <div class="work">
+        <article class="feature"><strong>15 events, one source of truth</strong><h3>INSIGHT event dashboards</h3><p>Dashboards and automations behind NetApp’s INSIGHT and INSIGHT Xtra events. They compare attendee records in RainFocus and Marketo, flag anyone who didn’t sync, and feed near-real-time attendance reports. Each event audit takes 30 minutes less.</p><ul class="apps"><li><img src="./assets/icons/rainfocus.svg" alt="" width="24" height="24">RainFocus</li><li><img src="./assets/icons/marketo.svg" alt="" width="24" height="24">Marketo</li><li><img src="./assets/icons/salesforce.svg" alt="" width="24" height="24">Salesforce</li><li><img src="./assets/icons/power-bi.svg" alt="" width="24" height="24">Power BI</li><li><img src="./assets/icons/javascript.svg" alt="" width="24" height="24">JavaScript</li></ul></article>
+        <article><strong>$500k a year</strong><h3>Component Document Maker</h3><p>A Chrome extension that replaced a paid product. Documenting a web page went from about an hour to 5 minutes, across 7,500+ pages.</p><dl class="before-after"><dt>Before: about an hour</dt><dd aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></dd><dt>Now: 5 minutes</dt><dd class="now" aria-hidden="true"><i></i></dd></dl><ul class="apps"><li><img src="./assets/icons/chrome.svg" alt="" width="24" height="24">Chrome</li><li><img src="./assets/icons/javascript.svg" alt="" width="24" height="24">JavaScript</li></ul></article>
+        <article><strong>~500k records</strong><h3>AI Translation Process</h3><p>Job titles and company names in Marketo, translated in bulk so global teams can use records they couldn’t process before.</p><figure class="sample"><ul><li><span lang="fr">Directeur marketing</span><b>Marketing Director</b></li><li><span lang="ja">マーケティング部長</span><b>Head of Marketing</b></li></ul><figcaption>Examples of the job titles it translates</figcaption></figure><ul class="apps"><li><img src="./assets/icons/marketo.svg" alt="" width="24" height="24">Marketo</li><li><img src="./assets/icons/openai.svg" alt="" width="24" height="24">OpenAI</li><li><img src="./assets/icons/azure.svg" alt="" width="24" height="24">Azure</li></ul></article>
+        <article><strong>3 days a cycle</strong><h3>SiteScope</h3><p>Ten separate web reports combined into one dashboard, fed by Google Analytics and Search Console.</p><ul class="apps"><li><img src="./assets/icons/google-analytics.svg" alt="" width="24" height="24">Google Analytics</li><li><img src="./assets/icons/search-console.svg" alt="" width="24" height="24">Search Console</li></ul></article>
+        <article><strong>30 min a report</strong><h3>AI Attendee Activity Report</h3><p>Shows sales what each attendee did at an event, with an AI summary and a suggested follow-up.</p><ul class="apps"><li><img src="./assets/icons/rainfocus.svg" alt="" width="24" height="24">RainFocus</li><li><img src="./assets/icons/javascript.svg" alt="" width="24" height="24">JavaScript</li></ul></article>
+        <article><strong>7 tools, 1 chat</strong><h3>AI Work Assistant</h3><p>A Chrome extension that answers questions from the apps a marketing team already uses. It also reads documents and spreadsheets on the device.</p><ul class="apps"><li><img src="./assets/icons/outlook.svg" alt="" width="24" height="24">Outlook</li><li><img src="./assets/icons/teams.svg" alt="" width="24" height="24">Teams</li><li><img src="./assets/icons/sharepoint.svg" alt="" width="24" height="24">SharePoint</li><li><img src="./assets/icons/slack.svg" alt="" width="24" height="24">Slack</li><li><img src="./assets/icons/zoom.svg" alt="" width="24" height="24">Zoom</li><li><img src="./assets/icons/asana.svg" alt="" width="24" height="24">Asana</li><li><img src="./assets/icons/bynder.svg" alt="" width="24" height="24">Bynder</li></ul></article>
+        <article><strong>15–20 min an upload</strong><h3>Bynder Upload Form</h3><p>Checks the metadata, files the asset, and opens the review task, so nobody has to do it by hand.</p><ul class="apps"><li><img src="./assets/icons/tray.svg" alt="" width="24" height="24">Tray.io</li><li><img src="./assets/icons/bynder.svg" alt="" width="24" height="24">Bynder</li><li><img src="./assets/icons/asana.svg" alt="" width="24" height="24">Asana</li></ul></article>
+      </div>
+      <h2 class="next">Personal projects</h2>
+      <div class="work side">
+<article><h3><a href="https://github.com/kylemathias/model-rankings">Model Rankings</a></h3><p>A public data feed that scores about 700 AI models and refreshes itself every day. Over 300 automatic updates so far.</p><ul class="apps"><li><img src="./assets/icons/github-actions.svg" alt="" width="24" height="24">GitHub Actions</li><li><img src="./assets/icons/node.svg" alt="" width="24" height="24">Node.js</li></ul></article>
+<article><h3>Restaurant website</h3><p>A redesign for a local restaurant, in preview now. The owners can change menus, hours, and events without calling me.</p><ul class="apps"><li><img src="./assets/icons/astro.svg" alt="" width="24" height="24">Astro</li><li><img src="./assets/icons/cloudflare.svg" alt="" width="24" height="24">Cloudflare</li></ul></article>
+<article><h3>Group Chat Playlist</h3><p>A prototype that spots songs shared in a group chat and adds them to a playlist, matching links from eight music services.</p><ul class="apps"><li><img src="./assets/icons/spotify.svg" alt="" width="24" height="24">Spotify</li><li><img src="./assets/icons/apple-music.svg" alt="" width="24" height="24">Apple Music</li><li><img src="./assets/icons/node.svg" alt="" width="24" height="24">Node.js</li></ul></article>
+<article><h3>Resume Builder</h3><p>Edits my resume in the browser, keeps every version, and exports the PDF you can download here.</p><ul class="apps"><li><img src="./assets/icons/javascript.svg" alt="" width="24" height="24">JavaScript</li><li><img src="./assets/icons/node.svg" alt="" width="24" height="24">Node.js</li></ul></article>
+      </div>
+      <p class="after-list"><a href="./projects.html">See all projects</a></p>
+    </section>
 
-    <!-- Core scripts with defer for non-blocking loading -->
-    <script src="./js/site-config.js" defer></script>
-    
-    <!-- Secondary non-critical scripts loaded in optimized order -->
-    <script src="./js/jquery.slim.min.js" defer></script>
-    <script src="./js/bootstrap.min.js" defer></script>
-    
-    <!-- Visual effects scripts loaded last -->
-    <script src="./js/three.min.js" defer></script>
-    <script src="./js/simplex-noise.min.js" defer></script>
-    <script src="./js/3d-hero-background.js" defer></script>
-    <script src="./js/script.js" defer></script>
-    <script src="./js/nav-animation.js" defer></script>
+    <section class="band" id="experience"><div class="wrap section two">
+      <div><h2>Experience</h2><a class="btn" href="./resume.html">Full resume</a></div>
+      <ol class="timeline">
+        <li><span class="dim">2023 – now</span><div><h3>Marketing Technical Program Specialist</h3><p>NetApp. Asset search for about 350 marketers, an AI knowledge pipeline, and event data feeds for INSIGHT.</p></div></li>
+        <li><span class="dim">2021 – 2023</span><div><h3>Application Administrator</h3><p>NetApp. Built the Chrome extension and an automated intake process connecting Asana and Bynder through Tray.io.</p></div></li>
+        <li><span class="dim">2019 – 2021</span><div><h3>Web Quality Analyst</h3><p>NetApp. Automated site checks in 8 languages through a major redesign.</p></div></li>
+        <li><span class="dim">2018 – 2019</span><div><h3>Web Publisher</h3><p>NetApp. Published 500+ pages across 8 localized sites.</p></div></li>
+        <li><span class="dim">2017 – 2018</span><div><h3>Software Engineer Intern, then Mobile Intern Lead</h3><p>Open Learning Exchange. Educational software and an Android app.</p></div></li>
+      </ol>
+    </div></section>
+
+    <section class="wrap section two" id="skills">
+      <h2>Skills</h2>
+      <dl class="toolbox">
+        <div><dt>Automation</dt><dd><ul class="apps"><li><img src="./assets/icons/tray.svg" alt="" width="24" height="24">Tray.io</li><li><img src="./assets/icons/power-automate.svg" alt="" width="24" height="24">Power Automate</li><li><img src="./assets/icons/power-apps.svg" alt="" width="24" height="24">Power Apps</li></ul></dd></div>
+        <div><dt>Marketing systems</dt><dd><ul class="apps"><li><img src="./assets/icons/marketo.svg" alt="" width="24" height="24">Marketo</li><li><img src="./assets/icons/salesforce.svg" alt="" width="24" height="24">Salesforce</li><li><img src="./assets/icons/rainfocus.svg" alt="" width="24" height="24">RainFocus</li><li><img src="./assets/icons/bynder.svg" alt="" width="24" height="24">Bynder</li><li><img src="./assets/icons/asana.svg" alt="" width="24" height="24">Asana</li></ul></dd></div>
+        <div><dt>APIs</dt><dd class="dim">REST, webhooks, OAuth 2.0, SSO, SFTP</dd></div>
+        <div><dt>AI and retrieval</dt><dd><ul class="apps"><li><img src="./assets/icons/openai.svg" alt="" width="24" height="24">OpenAI</li><li><img src="./assets/icons/cosmos-db.svg" alt="" width="24" height="24">Cosmos DB</li></ul><p class="dim">Embeddings, vector search, and RAG</p></dd></div>
+        <div><dt>Development</dt><dd><ul class="apps"><li><img src="./assets/icons/javascript.svg" alt="" width="24" height="24">JavaScript</li><li><img src="./assets/icons/vue.svg" alt="" width="24" height="24">Vue.js</li><li><img src="./assets/icons/sails.svg" alt="" width="24" height="24">Sails.js</li><li><img src="./assets/icons/html.svg" alt="" width="24" height="24">HTML</li><li><img src="./assets/icons/css.svg" alt="" width="24" height="24">CSS</li><li><img src="./assets/icons/chrome.svg" alt="" width="24" height="24">Chrome</li><li><img src="./assets/icons/azure-devops.svg" alt="" width="24" height="24">Azure DevOps</li></ul></dd></div>
+        <div><dt>Education</dt><dd class="dim">BS in Computer Science, San Jose State University</dd></div>
+      </dl>
+    </section>
+
+    <section class="hire" id="contact"><div class="wrap section">
+      <h2>Hiring? Let’s talk.</h2>
+      <p>Available for Marketing Technology Solutions Architect roles, remote or in the Bay Area.</p>
+      <div class="actions">
+        <a class="btn btn-main" href="mailto:kylemathias@gmail.com">kylemathias@gmail.com</a>
+        <a class="btn" href="https://linkedin.com/in/kylemathias">LinkedIn</a>
+        <a class="btn" href="https://github.com/kylemathias">GitHub</a>
+        <a class="btn" href="./assets/KyleMathiasResume.pdf" download>Resume</a>
+      </div>
+    </div></section>
+  </main>
 </body>
-
 </html>

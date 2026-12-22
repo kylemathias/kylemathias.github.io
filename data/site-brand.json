@@ -6,15 +6,15 @@
   "metaDescription": "Kyle Mathias is a Marketing Technology Solutions Architect connecting marketing platforms, automating workflows, and onboarding enterprise MarTech stacks. Core focus: Integrations · iPaaS · MarTech.",
   "metaKeywords": "Kyle Mathias, Marketing Technology Solutions Architect, MarTech, Integrations, iPaaS, Tray.io, Marketo, SFDC, portfolio, resume, contact",
   "shareImageAlt": "Kyle Mathias - Marketing Technology Solutions Architect | Integrations · iPaaS · MarTech",
-  "siteUrl": "https://kylemathias.com",
-  "shareImage": "https://kylemathias.com/assets/shareimage.jpg",
+  "siteUrl": "https://www.kylemathias.com",
+  "shareImage": "https://www.kylemathias.com/assets/share-2026.jpg",
   "pages": {
     "index": {
       "file": "index.html",
       "title": "Kyle Mathias",
       "descriptionPrefix": "",
-      "ogUrl": "https://kylemathias.com",
-      "twitterUrl": "https://kylemathias.com",
+      "ogUrl": "https://www.kylemathias.com/",
+      "twitterUrl": "https://www.kylemathias.com/",
       "ogTitle": "Kyle Mathias"
     },
     "about": {
@@ -22,47 +22,47 @@
       "title": "About | Kyle Mathias",
       "descriptionPrefix": "About Kyle Mathias. ",
       "keywordsSuffix": "about, ",
-      "ogUrl": "https://kylemathias.com",
-      "twitterUrl": "https://kylemathias.com",
-      "ogTitle": "Kyle Mathias"
+      "ogUrl": "https://www.kylemathias.com/about.html",
+      "twitterUrl": "https://www.kylemathias.com/about.html",
+      "ogTitle": "About | Kyle Mathias"
     },
     "resume": {
       "file": "resume.html",
       "title": "Resume | Kyle Mathias",
       "descriptionPrefix": "Kyle Mathias - Resume. ",
       "keywordsSuffix": "resume, CV, experience, skills, ",
-      "ogUrl": "https://kylemathias.com",
-      "twitterUrl": "https://kylemathias.com",
-      "ogTitle": "Kyle Mathias"
+      "ogUrl": "https://www.kylemathias.com/resume.html",
+      "twitterUrl": "https://www.kylemathias.com/resume.html",
+      "ogTitle": "Resume | Kyle Mathias"
     },
     "contact": {
       "file": "contact.html",
       "title": "Contact | Kyle Mathias",
       "descriptionPrefix": "Contact Kyle Mathias. ",
       "keywordsSuffix": "contact, ",
-      "ogUrl": "https://kylemathias.com",
-      "twitterUrl": "https://kylemathias.com",
-      "ogTitle": "Kyle Mathias"
+      "ogUrl": "https://www.kylemathias.com/contact.html",
+      "twitterUrl": "https://www.kylemathias.com/contact.html",
+      "ogTitle": "Contact | Kyle Mathias"
     },
     "thank-you": {
       "file": "thank-you.html",
       "title": "Thank You | Kyle Mathias",
       "descriptionPrefix": "Thank you for contacting Kyle Mathias. ",
       "keywordsSuffix": "thank you, contact, confirmation, ",
-      "ogUrl": "https://kylemathias.com",
-      "twitterUrl": "https://kylemathias.com",
-      "ogTitle": "Kyle Mathias"
+      "ogUrl": "https://www.kylemathias.com/thank-you.html",
+      "twitterUrl": "https://www.kylemathias.com/thank-you.html",
+      "ogTitle": "Thank You | Kyle Mathias"
     },
     "projects": {
       "file": "projects.html",
       "title": "Projects | Kyle Mathias",
-      "description": "Projects by Kyle Mathias — scrollable timeline of full-stack, automation, analytics, and AI product work.",
+      "description": "Projects by Kyle Mathias: full-stack, automation, analytics, and AI work, with the results each one delivered.",
       "keywords": "Kyle Mathias, projects, timeline, portfolio, automation, full stack, analytics, AI",
-      "ogUrl": "https://kylemathias.com/projects.html",
-      "twitterUrl": "https://kylemathias.com/projects.html",
+      "ogUrl": "https://www.kylemathias.com/projects.html",
+      "twitterUrl": "https://www.kylemathias.com/projects.html",
       "ogTitle": "Projects | Kyle Mathias",
-      "ogDescription": "A scrollable timeline of projects across web apps, desktop tools, automation, and analytics.",
-      "shareImageAlt": "Kyle Mathias Projects Timeline"
+      "ogDescription": "Internal tools, integrations, automation, and AI-powered workflows, with the results each one delivered.",
+      "shareImageAlt": "Kyle Mathias - Marketing Technology Solutions Architect | Integrations · iPaaS · MarTech"
     }
   }
 }

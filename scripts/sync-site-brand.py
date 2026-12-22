@@ -53,6 +53,7 @@ def build_standard_meta(brand: dict, page: dict) -> str:
         f'    <meta name="description" content="{description}">',
         f'    <meta name="keywords" content="{keywords}">',
         f'    <title>{title}</title>',
+        f'    <link rel="canonical" href="{og_url}">',
         '    <!-- Standard Image Meta Tag -->',
         f'    <meta name="image" content="{share_image}">',
         '',
@@ -93,6 +94,7 @@ def build_projects_meta(brand: dict, page: dict) -> str:
         f'    <meta name="description" content="{description}">',
         f'    <meta name="keywords" content="{keywords}">',
         f'    <title>{title}</title>',
+        f'    <link rel="canonical" href="{og_url}">',
         '',
         f'    <meta name="image" content="{share_image}">',
         f'    <meta property="og:url" content="{og_url}">',
@@ -139,7 +141,7 @@ def replace_region(content: str, start_marker: str, end_marker: str, replacement
         raise ValueError(f'Missing markers: {start_marker} ... {end_marker}')
 
     wrapped = f'{start_marker}\n{replacement}\n{indent}{end_marker}'
-    return pattern.sub(wrapped, content, count=1)
+    return pattern.sub(lambda _: wrapped, content, count=1)
 
 
 def build_site_config_brand(brand: dict) -> str:
@@ -156,7 +158,7 @@ def build_site_config_brand(brand: dict) -> str:
     ]
     lines = ['    brand: {']
     for key, value in fields:
-        lines.append(f'        {key}: {json.dumps(value)},')
+        lines.append(f'        {key}: {json.dumps(value, ensure_ascii=False)},')
     lines[-1] = lines[-1].rstrip(',')
     lines.append('    }')
     return '\n'.join(lines)
@@ -167,7 +169,7 @@ def sync_site_config(brand: dict) -> None:
     brand_block = build_site_config_brand(brand)
 
     if BRAND_START in content and BRAND_END in content:
-        content = replace_region(content, BRAND_START, BRAND_END, brand_block)
+        content = replace_region(content, BRAND_START, BRAND_END, f'{brand_block},')
     else:
         insert_at = content.find('    // Get all pages that should appear in navigation')
         if insert_at == -1:

@@ -1,22 +1,22 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <!-- site-brand:meta-start -->
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- site-brand:meta-start -->
     <meta name="description" content="Kyle Mathias - Resume. Kyle Mathias is a Marketing Technology Solutions Architect connecting marketing platforms, automating workflows, and onboarding enterprise MarTech stacks. Core focus: Integrations · iPaaS · MarTech.">
     <meta name="keywords" content="Kyle Mathias, resume, CV, experience, skills, Marketing Technology Solutions Architect, MarTech, Integrations, iPaaS, Tray.io, Marketo, SFDC, portfolio, resume, contact">
     <title>Resume | Kyle Mathias</title>
+    <link rel="canonical" href="https://www.kylemathias.com/resume.html">
     <!-- Standard Image Meta Tag -->
-    <meta name="image" content="https://kylemathias.com/assets/shareimage.jpg">
+    <meta name="image" content="https://www.kylemathias.com/assets/share-2026.jpg">
 
     <!-- Facebook Meta Tags -->
-    <meta property="og:url" content="https://kylemathias.com">
+    <meta property="og:url" content="https://www.kylemathias.com/resume.html">
     <meta property="og:type" content="website">
-    <meta property="og:title" content="Kyle Mathias">
+    <meta property="og:title" content="Resume | Kyle Mathias">
     <meta property="og:description" content="Kyle Mathias - Resume. Kyle Mathias is a Marketing Technology Solutions Architect connecting marketing platforms, automating workflows, and onboarding enterprise MarTech stacks. Core focus: Integrations · iPaaS · MarTech.">
-    <meta property="og:image" content="https://kylemathias.com/assets/shareimage.jpg">
+    <meta property="og:image" content="https://www.kylemathias.com/assets/share-2026.jpg">
     <meta property="og:image:width" content="1200">
     <meta property="og:image:height" content="630">
     <meta property="og:image:alt" content="Kyle Mathias - Marketing Technology Solutions Architect | Integrations · iPaaS · MarTech">
@@ -24,266 +24,152 @@
     <!-- Twitter Meta Tags -->
     <meta name="twitter:card" content="summary_large_image">
     <meta property="twitter:domain" content="kylemathias.com">
-    <meta property="twitter:url" content="https://kylemathias.com">
-    <meta name="twitter:title" content="Kyle Mathias">
+    <meta property="twitter:url" content="https://www.kylemathias.com/resume.html">
+    <meta name="twitter:title" content="Resume | Kyle Mathias">
     <meta name="twitter:description" content="Kyle Mathias - Resume. Kyle Mathias is a Marketing Technology Solutions Architect connecting marketing platforms, automating workflows, and onboarding enterprise MarTech stacks. Core focus: Integrations · iPaaS · MarTech.">
-    <meta name="twitter:image" content="https://kylemathias.com/assets/shareimage.jpg">
+    <meta name="twitter:image" content="https://www.kylemathias.com/assets/share-2026.jpg">
     <meta name="twitter:image:alt" content="Kyle Mathias - Marketing Technology Solutions Architect | Integrations · iPaaS · MarTech">
-    <!-- site-brand:meta-end -->
-    
-    <!-- Preconnect to critical origins -->
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    
-    <!-- Preload critical CSS and JS -->    <link rel="preload" href="./styles/main.css" as="style">
-    <link rel="stylesheet" href="./styles/main.css">
-    <link rel="preload" href="./js/site-config.js" as="script">
-    
-    <!-- Font Awesome for icons -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    <style>
-        /* Critical navigation styles */
-        body, html {
-          margin: 0;
-          padding: 0;
-          background-color: #000;
-          color: #fff;
-          font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
-          overscroll-behavior: none;
-        }
-        
-        #animated-nav {
-          position: fixed;
-          z-index: 100;
-          transition: all 0.5s cubic-bezier(0.25, 0.1, 0.25, 1);
-          padding: 15px 20px;
-          pointer-events: auto;
-        }
-        
-        #animated-nav.nav-top-left {
-          top: 20px;
-          left: 20px;
-          background-color: rgba(5, 14, 28, 0.66);
-          border: 1px solid rgba(125, 211, 252, 0.2);
-          border-radius: 22px;
-          box-shadow: 0 20px 60px rgba(0, 0, 0, 0.34);
-          backdrop-filter: blur(18px) saturate(150%);
-          -webkit-backdrop-filter: blur(18px) saturate(150%);
-        }
-        
-        #animated-nav .nav-header {
-          margin-right: 20px;
-          margin-bottom: 0;
-        }
-        
-        #animated-nav .nav-header-link {
-          font-size: 1.5em;
-          color: white;
-          text-decoration: none;
-          transition: all 0.5s ease;
-          position: relative;
-        }
-        
-        #animated-nav .nav-header-link:after {
-          content: '';
-          position: absolute;
-          width: 0;
-          height: 2px;
-          bottom: 0;
-          left: 0;
-          background: linear-gradient(135deg, #1e3a8a, #0ea5e9);
-          transition: width 0.3s ease;
-        }
-        
-        #animated-nav .nav-header-link:hover:after {
-          width: 100%;
-        }
-        
-        #animated-nav .nav-links {
-          gap: 15px;
-          display: flex;
-        }
-        
-        #animated-nav .nav-link {
-          position: relative;
-          text-decoration: none;
-          color: #fff;
-          padding: 5px 10px;
-        }
-        
-        #animated-nav .nav-link:after {
-          content: '';
-          position: absolute;
-          width: 0;
-          height: 2px;
-          bottom: 0;
-          left: 0;
-          background: linear-gradient(135deg, #1e3a8a, #0ea5e9);
-          transition: width 0.3s ease;
-        }
-        
-        #animated-nav .nav-link:hover:after,
-        #animated-nav .nav-link.active-link:after {
-          width: 100%;
-        }
-        
-        /* Mobile menu styles */
-        @media (max-width: 640px) {
-          #animated-nav.nav-top-left {
-            width: 100%;
-            left: 0;
-            right: 0;
-            top: 0;
-            box-sizing: border-box;
-            padding: calc(15px + env(safe-area-inset-top, 0px)) 15px calc(15px + env(safe-area-inset-bottom, 0px)) 15px;
-            border-radius: 0;
-          }
-          
-          #mobile-nav-toggle {
-            display: block;
-            position: absolute;
-            top: calc(15px + env(safe-area-inset-top, 0px));
-            left: 15px;
-            background: transparent;
-            border: none;
-            cursor: pointer;
-            z-index: 1001;
-          }
-          
-          #mobile-nav-toggle span {
-            display: block;
-            width: 25px;
-            height: 3px;
-            margin: 5px 0;
-            background-color: white;
-            border-radius: 2px;
-            transition: all 0.3s ease;
-          }
-          
-          #mobile-nav-toggle.active span:nth-child(1) {
-            transform: rotate(45deg) translate(5px, 5px);
-          }
-          
-          #mobile-nav-toggle.active span:nth-child(2) {
-            opacity: 0;
-          }
-          
-          #mobile-nav-toggle.active span:nth-child(3) {
-            transform: rotate(-45deg) translate(7px, -7px);
-          }
-          
-          /* Hide navigation elements by default on mobile */
-          #animated-nav.nav-top-left .nav-header,
-          #animated-nav.nav-top-left .nav-links {
-            display: none;
-          }
-          
-          /* Show all navigation elements when mobile menu is open */
-          #animated-nav.nav-top-left.mobile-menu-open {
-            height: 100vh;
-            height: 100dvh;
-            overflow-y: auto;
-            background-color: rgba(0, 0, 0, 0.95);
-          }
-          
-          #animated-nav.nav-top-left.mobile-menu-open .nav-header,
-          #animated-nav.nav-top-left.mobile-menu-open .nav-links {
-            display: flex;
-            flex-direction: column;
-            align-items: center;
-            width: 100%;
-          }
-          
-          #animated-nav.nav-top-left.mobile-menu-open .nav-header {
-            margin-bottom: 20px;
-            margin-top: 40px;
-          }
-          
-          #animated-nav.nav-top-left.mobile-menu-open .nav-links {
-            margin-top: 10px;
-          }
-          
-          #animated-nav.nav-top-left.mobile-menu-open .nav-link {
-            margin: 10px 0;
-            font-size: 1.3em;
-          }
-        }
+  <!-- site-brand:meta-end -->
+  <meta name="theme-color" content="#e8f1fa">
+  <link rel="icon" href="./assets/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="./assets/fonts/archivo-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="./styles/site.css">
+  <script src="./js/terrain.js" defer></script>
 
-        </style>
-    
-    <!-- Google tag (gtag.js) -->
-    <script async src="https://www.googletagmanager.com/gtag/js?id=G-LE73LE639D"></script>
-    <script>
-      window.dataLayer = window.dataLayer || [];
-      function gtag(){dataLayer.push(arguments);}
-      gtag('js', new Date());
-
-      gtag('config', 'G-LE73LE639D');
-    </script>
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-LE73LE639D"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-LE73LE639D');
+  </script>
 </head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-head">
+    <div class="wrap">
+      <a class="site-name" href="./">Kyle Mathias</a>
+      <nav class="site-nav" aria-label="Main">
+        <a href="./about.html">About</a>
+        <a href="./projects.html">Projects</a>
+        <a href="./resume.html" aria-current="page">Resume</a>
+        <a href="./contact.html">Contact</a>
+      </nav>
+    </div>
+  </header>
 
-<body class="resume-page">
-    <!-- Animated Navigation Component with top-left positioning -->
-    <div id="animated-nav" class="nav-top-left">
-        <button id="mobile-nav-toggle" aria-label="Toggle mobile menu">
-            <span></span>
-            <span></span>
-            <span></span>
-        </button>        <div class="nav-header">
-          <a href="index.html" class="nav-header-link">Kyle Mathias</a>
-          <!-- site-brand:nav-subtitles-start -->
+  <main id="main">
+    <div class="wrap">
+      <header class="page-head">
+        <h1>Resume</h1>
+        <p>Marketing Technology Solutions Architect with 7+ years connecting marketing platforms, automating workflows, and onboarding systems across enterprise MarTech stacks. Designs integrations across SFDC, Marketo, Tray.io, and analytics/reporting tools; builds fit-for-purpose solutions when off-the-shelf products do not exist.</p>
+        <div class="actions"><a class="btn btn-main" href="assets/KyleMathiasResume.pdf" download>Download PDF</a></div>
+      </header>
+      <!-- resume:start -->
+      <section class="cv-section">
+        <h2>Work history</h2>
+        <div class="jobs">
+          <article class="job">
+            <div class="job-top"><h3>Marketing Technical Program Specialist</h3><p class="when">May 2023 – Current</p></div>
+            <p>NetApp, Inc., San Jose, United States</p>
+            <ul>
+              <li>Architected and launched an Asset Database (centralized searchable repo for web pages, PDFs, videos) used by ~350 marketers; improved asset discoverability, cut duplicate content and translation costs, and reduced average search time by ~10 minutes per user.</li>
+              <li>Built and shipped an AI work assistant (Chrome extension in React and TypeScript) that searches Outlook, Teams, SharePoint, Slack, Asana, Zoom, and Bynder from one chat; added on-device document and spreadsheet analysis, 1,800+ automated tests, and an Azure dashboard for usage and cost.</li>
+              <li>Built event data dashboards for INSIGHT and INSIGHT Xtra (RainFocus and Marketo APIs, automated data pulls, Playwright tests) that monitor attendee sync across 15 events, save 30 minutes per audit, and give sales AI-written attendee summaries.</li>
+              <li>Designed and productionized a retrieval-augmented knowledge pipeline (scraping, Markdown chunking, OpenAI embeddings, Cosmos DB vector store) for an internal Tray.io-orchestrated Merlin agent; implemented chunking strategy, embedding versioning, and a priority fallback DB to improve relevance and reduce manual lookups across ~7,500 pages in 9 languages.</li>
+              <li>Led integrations and automated data exports for NetApp INSIGHT attendee workflows: built SFTP export pipelines and mapped/integrated Salesforce (SFDC), Marketo, and GARD datasets for DSS ingestion and Power BI reporting; automated registration enhancements and sales-order passes to eliminate manual processing, accelerate reporting, and enable near-real-time attendance dashboards for event stakeholders.</li>
+              <li>Implemented a multi-year extension to the PowerApps Marketing Travel Request system, preserving UX while adding long-term expense tracking and cost transparency for ~350 marketers.</li>
+            </ul>
+          </article>
+          <article class="job">
+            <div class="job-top"><h3>Application Administrator</h3><p class="when">April 2021 – May 2023</p></div>
+            <p>NetApp, Inc., San Jose, United States</p>
+            <ul>
+              <li>Engineered and deployed a custom Chrome Extension for web page scraping, automating the extraction of content, images, links, and metadata from over 7,500 pages in 9 languages on netapp.com, reducing manual scraping time from approximately 1 hour to 5 minutes per page.</li>
+              <li>The Chrome Extension achieved annual cost savings of $500,000 by replacing a third-party SaaS product and significantly improved content accuracy to 100% by directly capturing live page data.</li>
+              <li>Developed and implemented a Digital File Ingestion Form and automation workflow that processes ~100 assets per quarter, saving 1-2 SLA days by automating handoff to content auditors and the Web Development Queue upon approval.</li>
+              <li>The automated intake process reduced errors and improved data accuracy through structured input requirements for asset submissions, integrating the form, Asana, and Bynder using Tray.io as an integration intermediate.</li>
+            </ul>
+          </article>
+          <article class="job">
+            <div class="job-top"><h3>Web Quality Analyst</h3><p class="when">October 2019 – April 2021</p></div>
+            <p>NetApp, Inc., San Jose, United States</p>
+            <ul>
+              <li>Ensured web quality and consistency across 8 languages for netapp.com during a major site redesign by designing and implementing an automated scanning system, significantly increasing testing efficiency.</li>
+              <li>Collaborated with cross-functional development and localization teams to identify, document, and resolve ~200+ defects per release cycle, reducing post-launch issues and accelerating time-to-publish.</li>
+            </ul>
+          </article>
+          <article class="job">
+            <div class="job-top"><h3>Web Publisher</h3><p class="when">June 2018 – October 2019</p></div>
+            <p>NetApp, Inc., San Jose, United States</p>
+            <ul>
+              <li>Published and maintained web content for netapp.com, utilizing content management systems and ensuring adherence to brand guidelines and quality standards.</li>
+              <li>Managed publishing workflows for 500+ pages across 8 localized sites, coordinating with translation vendors and marketing stakeholders to meet campaign deadlines.</li>
+            </ul>
+          </article>
+          <article class="job">
+            <div class="job-top"><h3>Software Engineer Intern / Mobile Intern Lead</h3><p class="when">March 2017 – May 2018</p></div>
+            <p>Open Learning Exchange, Remote</p>
+            <ul>
+              <li>Promoted from intern to mobile lead; led development of OLE's BeLL educational software using Vagrant, VirtualBox, CouchDB, JavaScript, and HTML.</li>
+              <li>Developed and maintained a Take Home Android application using Android Studio, XML, and Java.</li>
+              <li>Managed project workflow and version control utilizing Git and GitHub.</li>
+            </ul>
+          </article>
+        </div>
+      </section>
+      <section class="cv-section">
+        <h2>Projects</h2>
+        <div class="job">
+            <ul class="flush">
+              <li><b><a href="https://github.com/kylemathias/model-rankings">Model Rankings</a>:</b> public data feed scoring about 700 AI models, refreshed daily by GitHub Actions with 300+ automated updates to date.</li>
+              <li><b>Restaurant Website (in preview):</b> Astro site on Cloudflare that lets the owners update menus, hours, and events themselves; automated accessibility scan found no issues.</li>
+            </ul>
+        </div>
+      </section>
+      <section class="cv-section">
+        <h2>Skills</h2>
+        <dl class="skills">
+          <div><dt>Marketing Platforms</dt><dd>Marketo, Salesforce (SFDC), RainFocus, Bynder, Asana, Google Analytics, Google Search Console, Power BI</dd></div>
+          <div><dt>Automation &amp; iPaaS</dt><dd>Tray.io, Power Automate, PowerApps</dd></div>
+          <div><dt>APIs and Integration</dt><dd>HTTP, JSON, pagination, rate limits, OAuth 2.0, SSO, JWT-like token patterns, webhooks, SFTP</dd></div>
+          <div><dt>Languages &amp; Frontend</dt><dd>JavaScript, TypeScript, React, Vue.js, HTML, CSS, Bootstrap</dd></div>
+          <div><dt>Backend &amp; Web</dt><dd>Sails.js, Nginx, REST APIs</dd></div>
+          <div><dt>Cloud &amp; Data</dt><dd>Microsoft Azure, Cosmos DB (vector search)</dd></div>
+          <div><dt>AI &amp; Retrieval / RAG</dt><dd>Retrieval-Augmented Generation (RAG) concepts, OpenAI embeddings, embedding versioning, chunking strategies, vector search, agent orchestration, LLM tool use, AI coding agents (Claude Code, Codex, Cursor)</dd></div>
+          <div><dt>DevOps &amp; Source Control</dt><dd>Azure DevOps, Git, GitHub Actions, automated testing</dd></div>
+          <div><dt>Extensions &amp; UI Tools</dt><dd>Chrome Extension Development, DataTables.net</dd></div>
+          <div><dt>Security &amp; Identity</dt><dd>Azure Entra ID, SSO configuration, SSL/TLS, data provenance &amp; access controls</dd></div>
+          <div><dt>Project &amp; Workflow</dt><dd>Project Management, Jira, Asana</dd></div>
+        </dl>
+      </section>
+      <section class="cv-section">
+        <h2>Education</h2>
+        <div>
+          <div class="job-top"><h3>Bachelor of Science in Computer Science</h3><p class="when">January 2016</p></div>
+          <p class="dim">San Jose State University, San Jose, California</p>
+        </div>
+      </section>
+      <!-- resume:end -->
+    </div>
+  </main>
+
+  <footer class="site-foot">
+    <div class="wrap">
+      <div>
+        <!-- site-brand:nav-subtitles-start -->
           <p class="subtitle">Marketing Technology Solutions Architect</p>
           <p class="subtitle-skills">Integrations · iPaaS · MarTech</p>
-          <!-- site-brand:nav-subtitles-end -->
-        </div>
-        <div class="nav-links">
-            <a href="about.html" class="nav-link" id="about-link">About</a>
-            <a href="resume.html" class="nav-link active-link" id="resume-link">Resume</a>
-          <a href="projects.html" class="nav-link" id="projects-link">Projects</a>
-            <a href="contact.html" class="nav-link" id="contact-link">Contact</a>
-        </div>
+        <!-- site-brand:nav-subtitles-end -->
+      </div>
+      <div class="foot-links">
+        <a href="mailto:kylemathias@gmail.com">kylemathias@gmail.com</a>
+        <a href="https://linkedin.com/in/kylemathias">LinkedIn</a>
+        <a href="https://github.com/kylemathias">GitHub</a>
+      </div>
     </div>
-
-    <!-- Page content container - moved before canvas for better LCP -->
-    <main id="page-content" class="content-container inner-page-shell">
-      <header class="page-hero">
-        <h1>Resume</h1>
-      </header>
-
-      <!-- Resume Download Section -->
-      <div class="resume-container page-panel">
-            <!-- Resume date -->
-            <span class="resume-date">Last updated: June 13, 2026</span>
-              <!-- Download button with icon -->
-            <a href="assets/KyleMathiasResume.pdf" class="download-btn" download="KyleMathiasResume.pdf">
-                <i class="fas fa-download"></i> Download Resume
-            </a>
-            
-            <!-- PDF Viewer -->
-            <div class="pdf-container">
-                <object data="assets/KyleMathiasResume.pdf" type="application/pdf" width="100%" height="100%">
-                    <p>It appears your browser doesn't support embedded PDFs. 
-                    <a href="assets/KyleMathiasResume.pdf" download="KyleMathiasResume.pdf">Click here to download my resume instead.</a></p>
-                </object>
-            </div>
-        </div>
-          </main>
-
-    <!-- Canvas for 3D background - loaded after critical content -->
-    <canvas id="3D-background-three-canvas5"></canvas>
-
-    <!-- Scripts -->
-    <script src="./js/jquery.slim.min.js" defer></script>
-    <script src="js/bootstrap.min.js" defer></script>
-    <script src="./js/three.min.js" defer></script>
-    <script src="./js/simplex-noise.min.js" defer></script>
-    <script src="./js/3d-hero-background.js" defer></script>
-    <script src="./js/nav-animation.js" defer></script>
-    <script>
-        // Track resume downloads
-        document.querySelector('.download-btn').addEventListener('click', function() {
-            console.log('Resume downloaded');
-            // You could add analytics tracking here if desired
-        });
-    </script>
+    <canvas data-terrain data-horizon="0.8" aria-hidden="true"></canvas>
+  </footer>
 </body>
 </html>
